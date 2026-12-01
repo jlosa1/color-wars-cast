@@ -1,5 +1,6 @@
 import { Suspense } from "react";
 import { GamePicker } from "@/components/game-picker";
+import { MatchupMatrix } from "@/components/matchup-matrix";
 import { SiteHeader } from "@/components/site-header";
 
 export default function Home() {
@@ -15,6 +16,7 @@ export default function Home() {
             captions.
           </p>
         </div>
+        <MatchupMatrix />
         <Suspense
           fallback={<p className="text-muted-foreground">Loading the games…</p>}
         >
